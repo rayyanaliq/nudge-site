@@ -1,0 +1,9 @@
+:root{color-scheme:light dark}
+body{font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:680px;margin:0 auto;padding:48px 22px 80px;color:#151515;background:#f3f3ef}
+@media (prefers-color-scheme:dark){body{color:#eee;background:#121212}a{color:#9cc4ff}}
+h1{font-size:44px;line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:22px;margin:34px 0 6px}
+.sub{font-size:20px;opacity:.75;margin:0 0 28px}
+.card{background:rgba(127,127,127,.09);border-radius:18px;padding:18px 20px;margin:12px 0}
+footer{margin-top:48px;font-size:14px;opacity:.65}
+nav a{margin-right:16px}
