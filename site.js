@@ -11,6 +11,15 @@
     say.textContent = '';
     words = text.map(w => { const s = document.createElement('span'); s.textContent = w; say.append(s, ' '); return s; });
   }
+  // Sections below the fold ease in once; without JavaScript they are simply there.
+  if (!calm && 'IntersectionObserver' in window) {
+    const seen = new IntersectionObserver(all => all.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('risen'); e.target.classList.remove('rise'); seen.unobserve(e.target); }
+    }), { threshold: .12 });
+    document.querySelectorAll('.alert > *, .privacy > *, .faq > *, .end > *, .inline').forEach(e => {
+      if (e.getBoundingClientRect().top > innerHeight) { e.classList.add('rise'); seen.observe(e); }
+    });
+  }
   let queued = false;
   const draw = () => {
     queued = false;
