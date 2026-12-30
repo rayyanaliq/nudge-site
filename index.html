@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nudge: a heads-up before it costs you</title>
-<meta name="description" content="Nudge finds the returns, renewals and bills in your email and reminds you in time. Coming soon to iPhone.">
+<meta name="description" content="Nudge finds your returns, gets the QR code ready and reminds you before the window closes. Coming soon to iPhone.">
 <link rel="canonical" href="https://mynudge.co/">
 <meta name="application-name" content="Nudge">
 <meta name="apple-mobile-web-app-title" content="Nudge">
@@ -14,23 +14,23 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://mynudge.co/">
 <meta property="og:title" content="Nudge: a heads-up before it costs you">
-<meta property="og:description" content="Nudge finds the returns, renewals and bills in your email and reminds you in time. Coming soon to iPhone.">
-<meta property="og:image" content="https://mynudge.co/img/share.png?v=5">
+<meta property="og:description" content="Nudge finds your returns, gets the QR code ready and reminds you before the window closes. Coming soon to iPhone.">
+<meta property="og:image" content="https://mynudge.co/img/share.png?v=6">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Nudge logo and tagline, A heads-up before it costs you, beside the app on an iPhone">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Nudge: a heads-up before it costs you">
-<meta name="twitter:description" content="Nudge finds the returns, renewals and bills in your email and reminds you in time. Coming soon to iPhone.">
-<meta name="twitter:image" content="https://mynudge.co/img/share.png?v=5">
+<meta name="twitter:description" content="Nudge finds your returns, gets the QR code ready and reminds you before the window closes. Coming soon to iPhone.">
+<meta name="twitter:image" content="https://mynudge.co/img/share.png?v=6">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" as="image" href="/img/home.webp">
+<link rel="preload" as="image" href="/img/return.webp?v=6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mynudge.co/#org", "name": "Nudge", "url": "https://mynudge.co/", "logo": "https://mynudge.co/img/icon-512.png", "slogan": "A heads-up before it costs you."}, {"@type": "WebSite", "name": "Nudge", "alternateName": "mynudge.co", "url": "https://mynudge.co/", "publisher": {"@id": "https://mynudge.co/#org"}}]}</script>
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -42,47 +42,52 @@
 <main id="main">
 <section class="hero">
   <h1>A <span>heads-up</span> before it costs you.</h1>
-  <p class="lead">Nudge finds the returns, renewals and bills in your email, then reminds you while there is still time.</p>
+  <p class="lead">Nudge finds your returns, gets the QR code ready and reminds you before the window closes.</p>
   <p class="cta"><a class="button" href="#how">See how it works</a><span>Coming soon to iPhone</span></p>
-  <div class="stage"><div class="phone" id="heroPhone" data-start="tab:home"><img src="img/home.webp" width="780" height="1696" alt="Nudge home screen: $494.89 due this week, a calendar of upcoming dates, and a list of what is next"></div><button class="try" type="button" hidden></button></div>
+  <div class="stage"><div class="phone" id="heroPhone" data-start="sheet:item1" data-note="Tap the phone to try a return"><img src="img/return.webp?v=6" width="780" height="1696" alt="An Amazon return in Nudge: $127.47, 2 days left, and a QR code for each package"></div><button class="try" type="button" hidden></button></div>
 </section>
 
 <section class="say">
-  <p id="say">A return window closes. A free trial starts charging. A card payment slips by a day. The warning was sitting in your inbox. Nudge finds it and keeps the date.</p>
+  <p id="say">You meant to send it back. The box sat by the door, the window closed, and the money was gone. Nudge finds the return in your email and keeps the date for you.</p>
 </section>
 
 <section class="tour" id="how">
   <div class="steps">
+    <article data-show="sheet:mail1">
+      <h2>It starts with the email.</h2>
+      <p>When a store approves your return, Nudge picks out the items, the refund and the last day to send it back. You do not have to type anything.</p>
+      <div class="inline"><div class="phone" data-start="sheet:mail1"><img loading="lazy" src="img/email.webp?v=6" width="780" height="1696" alt="An Amazon return email with the items, refund and deadline Nudge found in it"></div><button class="try" type="button" hidden></button></div>
+    </article>
+    <article data-show="sheet:item1">
+      <h2>The right QR code for every package.</h2>
+      <p>Amazon often splits one return into several packages. Nudge keeps each item with its own QR code, or its own label to print, so nothing gets mixed up at the counter.</p>
+      <div class="inline"><div class="phone" data-start="sheet:item1"><img loading="lazy" src="img/return.webp?v=6" width="780" height="1696" alt="An Amazon return split into three packages, each with its own QR code or label"></div><button class="try" type="button" hidden></button></div>
+    </article>
+    <article data-show="sheet:drop1">
+      <h2>Drop it off. Know where it stands.</h2>
+      <p>Tell Nudge when you have dropped it off. With your email connected, it follows the store and carrier updates until your refund arrives.</p>
+      <div class="inline"><div class="phone" data-start="sheet:drop1"><img loading="lazy" src="img/dropped.webp?v=6" width="780" height="1696" alt="Return status showing the package has been dropped off"></div><button class="try" type="button" hidden></button></div>
+    </article>
+    <article data-show="tab:done@1000">
+      <h2>See the money come back.</h2>
+      <p>Every refund is added up in one place, with the store, the date and the amount behind it.</p>
+      <div class="inline"><div class="phone" data-start="tab:done@1000"><img loading="lazy" src="img/saved.webp?v=6" width="780" height="1696" alt="Money back screen with $175.47 in refunds recovered"></div><button class="try" type="button" hidden></button></div>
+    </article>
     <article data-show="tab:home">
-      <h2>Everything due, on one screen.</h2>
-      <p>See what the week will cost and what comes first. Cards, subscriptions, insurance, car loans, mortgages and returns all sit in one list, sorted by date.</p>
-      <div class="inline"><div class="phone" data-start="tab:home"><img loading="lazy" src="img/home.webp" width="780" height="1696" alt="Home screen with this week's total and upcoming deadlines"></div><button class="try" type="button" hidden></button></div>
-    </article>
-    <article data-show="sheet:pass">
-      <h2>Returns, ready for the counter.</h2>
-      <p>Sending back three things in three packages? Each item gets its own QR code or its own label, so you know which one to show. Need paper? Print just the shipping label.</p>
-      <div class="inline"><div class="phone" data-start="sheet:pass"><img loading="lazy" src="img/return.webp" width="780" height="1696" alt="A return split into three packages, each with its own QR code"></div><button class="try" type="button" hidden></button></div>
-    </article>
-    <article data-show="sheet:loan">
-      <h2>Know when the fee really hits.</h2>
-      <p>The due date is only half the story. Nudge shows the grace window next to it, with the late fee and the day it lands.</p>
-      <div class="inline"><div class="phone" data-start="sheet:loan"><img loading="lazy" src="img/loan.webp" width="780" height="1696" alt="A car payment with its due date, grace window and late fee"></div><button class="try" type="button" hidden></button></div>
-    </article>
-    <article data-show="tab:done">
-      <h2>Watch the savings add up.</h2>
-      <p>Refunds you got back and late fees you avoided are counted in one place, with a history behind every dollar.</p>
-      <div class="inline"><div class="phone" data-start="tab:done"><img loading="lazy" src="img/saved.webp" width="780" height="1696" alt="Money back screen with refunds recovered and late fees avoided"></div><button class="try" type="button" hidden></button></div>
+      <h2>Bills and renewals too.</h2>
+      <p>Subscriptions, cards, insurance and loans sit in the same list as your returns, sorted by what is due first.</p>
+      <div class="inline"><div class="phone" data-start="tab:home"><img loading="lazy" src="img/home.webp?v=6" width="780" height="1696" alt="Home screen with returns, a renewal and a card payment sorted by date"></div><button class="try" type="button" hidden></button></div>
     </article>
   </div>
-  <div class="pin"><div><div class="phone" id="tourPhone"><img src="img/home.webp" width="780" height="1696" alt=""></div><button class="try" type="button" hidden></button></div></div>
+  <div class="pin"><div><div class="phone" id="tourPhone"><img src="img/email.webp?v=6" width="780" height="1696" alt=""></div><button class="try" type="button" hidden></button></div></div>
 </section>
 
 <section class="alert">
   <div class="words">
     <h2>A reminder you will actually hear.</h2>
-    <p>Notifications are easy to swipe away. For the ones that matter, Nudge can read the deadline aloud: who it is, how much, and when it is due.</p>
+    <p>Notifications are easy to swipe away. Nudge can read the deadline aloud: which return it is, how much you get back, and how many days are left.</p>
   </div>
-  <div class="hold"><div class="phone dark" data-start="call:call"><img loading="lazy" src="img/alert.webp?v=3" width="780" height="1696" alt="Spoken alert screen for a $312.40 card payment due tomorrow, with Not now and Listen buttons"></div><button class="try" type="button" hidden></button></div>
+  <div class="hold"><div class="phone dark" data-start="call:call" data-note="Tap Listen to hear it"><img loading="lazy" src="img/alert.webp?v=6" width="780" height="1696" alt="Spoken alert screen for a $127.47 Amazon return with 2 days left, with Not now and Listen buttons"></div><button class="try" type="button" hidden></button></div>
 </section>
 
 <section class="privacy" id="privacy">
@@ -105,6 +110,8 @@
   <h2>Questions</h2>
   <div>
     <details><summary>When can I get it?</summary><p>Nudge is in private beta on iPhone. It will be on the App Store when it is ready.</p></details>
+    <details><summary>Which stores does it work with?</summary><p>Amazon is the store we have tested most. Nudge also reads return emails from other stores, and you can add any return by hand.</p></details>
+    <details><summary>Does Nudge start the return for me?</summary><p>No. You start it with the store, as you do now. Nudge takes over from there with the QR code or label, the deadline and the refund.</p></details>
     <details><summary>Do I have to connect my email?</summary><p>No. You can add a deadline by hand, scan a receipt or paste in an email. Connecting an inbox lets Nudge find them for you.</p></details>
     <details><summary>Can Nudge pay a bill or cancel a subscription?</summary><p>No. It tells you what is due and when, and you decide what to do about it.</p></details>
     <details><summary>How do I disconnect my email?</summary><p>Open Settings in Nudge and disconnect the account. Deleting the app also deletes the data it keeps on your iPhone.</p></details>
@@ -118,11 +125,11 @@
 </main>
 
 <footer class="foot"><div>
-  <p>App screens show sample data. Stores, banks and amounts are made up.</p>
+  <p>App screens show sample data. The orders, emails and amounts are made up. Nudge is not affiliated with Amazon, UPS or FedEx.</p>
   <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav>
-  <p>© 2026 Nudge. iPhone and App Store are trademarks of Apple Inc.</p>
+  <p>© 2026 Nudge. iPhone and App Store are trademarks of Apple Inc. Other names belong to their owners.</p>
 </div></footer>
-<script src="demo.js?v=5"></script>
-<script src="site.js?v=5"></script>
+<script src="demo.js?v=6"></script>
+<script src="site.js?v=6"></script>
 </body>
 </html>
