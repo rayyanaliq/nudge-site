@@ -33,22 +33,33 @@
 <header class="nav"><div><a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 379.5 126" class="logo" role="img" aria-label="Nudge"><g transform=""><path d="M0 86V23H16V31C21 24 28 21 37 21C51 21 59 30 59 45V86H42V47C42 38 38 34 30 34C22 34 17 40 17 49V86Z M68 23H85V61C85 70 89 74 97 74C105 74 110 68 110 59V23H127V86H111V78C106 85 99 88 90 88C76 88 68 79 68 64Z M182 0H200V86H183V78C178 85 171 88 163 88C146 88 135 75 135 55C135 35 147 21 164 21C172 21 178 24 182 30ZM152 55C152 68 158 75 168 75C177 75 183 67 183 55C183 42 177 35 168 35C158 35 152 43 152 55Z M253 23H270V83C270 101 259 110 239 110C223 110 213 103 209 92L225 88C227 95 232 98 240 98C250 98 254 93 254 83V76C249 83 242 86 234 86C218 86 206 73 206 54C206 35 218 21 235 21C243 21 249 24 253 30ZM223 54C223 66 229 73 239 73C248 73 254 65 254 54C254 42 248 35 239 35C229 35 223 43 223 54Z M338 58H294C295 69 302 75 312 75C319 75 324 72 327 67L337 74C332 83 323 88 311 88C291 88 276 74 276 55C276 35 290 21 309 21C327 21 338 35 338 53ZM294 47H322C321 38 316 34 309 34C301 34 295 39 294 47Z" fill="currentColor" fill-rule="evenodd"/><circle cx="354" cy="77" r="9.5" fill="#FFC83D"/></g></svg></a></div></header>
 <main>
 <h1>Privacy policy</h1>
-<p class="sub">Last updated December 10, 2026</p>
+<p class="sub">Last updated December 30, 2026</p>
 
 <h2>The short version</h2>
 <p>Nudge reads your store and billing emails on your iPhone to find deadlines. Your emails are not sent to us, we don't run a server that stores them, and we never sell or share your data.</p>
 
 <h2>What Nudge accesses</h2>
-<p>If you choose to connect an email account (for example with "Continue with Google"), Nudge requests <b>read-only</b> access to your mailbox. For Gmail this is the <code>gmail.readonly</code> permission. Nudge uses it only to look for emails about returns, subscription renewals, free trials and bills, and to read the deadline, amount, merchant and return code from those emails.</p>
+<p>If you choose to connect an email account (for example with "Continue with Google"), Nudge requests <b>read-only</b> access to your mailbox. For Gmail this is the <code>gmail.readonly</code> permission. Nudge uses it only to look for emails about returns, subscription renewals, free trials and bills, and to read the deadline, amount, merchant and return code from those emails. The emails it uses are saved on your iPhone so you can read them in Nudge's Inbox.</p>
 <p>Nudge cannot send, delete, move or change any email.</p>
+
+<h2>Other permissions</h2>
+<p>Each of these is optional. Your iPhone asks you first, and you can change your mind in iPhone Settings.</p>
+<ul>
+<li><b>Microphone and speech:</b> used only while you talk to Nudge. Your iPhone turns your words into text on the device when it can. Otherwise Apple's speech service does it, under Apple's privacy policy. Nudge doesn't keep recordings.</li>
+<li><b>Location:</b> used while the app is open to find drop-off places near you with Apple Maps. Nudge doesn't store your location or send it to us.</li>
+<li><b>Camera and photos:</b> used to scan receipts and return codes on your iPhone, and to save a return pass when you ask.</li>
+<li><b>Calendar:</b> used only to add a deadline when you ask. Nudge can't read your calendar.</li>
+<li><b>Notifications:</b> reminders are scheduled on your iPhone.</li>
+</ul>
 
 <h2>Where your data is processed and stored</h2>
 <ul>
 <li>Emails are fetched directly from your email provider (such as Google) to your iPhone and read there by Apple's on-device model. They are not uploaded to Nudge.</li>
 <li>The deadlines Nudge finds are stored only on your iPhone.</li>
 <li>Sign-in tokens and app passwords are stored in your iPhone's Keychain.</li>
+<li>To find a return code or label, Nudge may load the images and return links in a store's email. They load directly from the store or its shipping partner, which can see that they were opened, as in any email app.</li>
 <li>If you open a store's return page inside Nudge to fetch a return QR code, that page loads directly from the store, like it would in Safari.</li>
-<li>Optional: if you choose to use a private Nudge forwarding address, emails you forward are held briefly by our mail service only until your iPhone downloads them, then deleted.</li>
+<li>Subscriptions are bought through Apple. We never see your card or payment details.</li>
 </ul>
 
 <h2>What we don't do</h2>
@@ -63,7 +74,7 @@
 <p>Nudge's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Gmail data is used only to show you your own deadlines inside the app.</p>
 
 <h2>Disconnecting and deleting</h2>
-<p>You can disconnect an email account at any time in Nudge's Settings, which removes its sign-in from your iPhone and revokes Nudge's access. Deleting the app deletes all Nudge data on your iPhone. You can also remove Nudge's access to Google at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>You can disconnect an email account at any time in Nudge's Settings, which removes its sign-in from your iPhone and revokes Nudge's access. "Erase everything" in Settings deletes your deadlines and saved emails and disconnects your accounts. Deleting the app deletes them too, but iOS can keep a saved sign-in, so disconnect your email first. You can also remove Nudge's access to Google at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
 <h2>Children</h2>
 <p>Nudge is not intended for children under 13.</p>
@@ -72,7 +83,7 @@
 <p>If this policy changes, we'll update the date above.</p>
 
 <h2>Contact</h2>
-<p>Questions? <a href="https://github.com/rayyanaliq/nudge-site/issues">Open an issue</a> or use the support email shown on Google's sign-in screen.</p>
+<p>Questions? See <a href="support.html">Help and support</a>.</p>
 </main>
-<footer class="foot"><div><nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav></div></footer>
+<footer class="foot"><div><nav aria-label="Footer"><a href="./">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav></div></footer>
 </body></html>
