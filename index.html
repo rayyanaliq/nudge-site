@@ -1,14 +1,115 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nudge: catch money deadlines before they cost you</title><link rel="stylesheet" href="style.css"></head>
-<body>
-<h1>Nudge</h1>
-<p class="sub">Catch money deadlines before they cost you.</p>
-<div class="card"><b>Returns</b>: return windows, return QR codes and the nearest drop-off, all in one pass.</div>
-<div class="card"><b>Renewals</b>: free trials and subscriptions, flagged before they charge you.</div>
-<div class="card"><b>Bills</b>: cards, insurance, car loans and mortgages, before a late fee hits.</div>
-<h2>How it works</h2>
-<p>Connect your email and Nudge finds return, renewal and bill emails on its own. Emails are read on your iPhone by Apple's on-device model. Nudge only reads, and can never send, delete or change anything in your mailbox.</p>
-<p>Nudge is an iPhone app, currently in private beta.</p>
-<footer><nav><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav></footer>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nudge: never miss a money deadline</title>
+<meta name="description" content="Nudge finds the returns, renewals and bills in your email and reminds you before they cost you. Coming soon to iPhone.">
+<meta name="theme-color" content="#f2f2ef">
+<link rel="canonical" href="https://mynudge.co/">
+<meta property="og:title" content="Nudge: never miss a money deadline">
+<meta property="og:description" content="Returns, renewals and bills, caught before they cost you. Coming soon to iPhone.">
+<meta property="og:url" content="https://mynudge.co/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mynudge.co/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/home.webp">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div>
+  <a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28">Nudge</a>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#privacy">Privacy</a><a href="#questions">Questions</a></nav>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <h1>Never miss a money deadline.</h1>
+  <p class="lead">Nudge finds the returns, renewals and bills in your email, then reminds you before they cost you.</p>
+  <p class="cta"><a class="button" href="#how">See how it works</a><span>Coming soon to iPhone</span></p>
+  <div class="stage"><div class="phone" id="heroPhone"><img src="img/home.webp" width="780" height="1696" alt="Nudge home screen: $494.89 due this week, a calendar of upcoming dates, and a list of what is next"></div></div>
+</section>
+
+<section class="say">
+  <p id="say">A return window closes. A free trial starts charging. A card payment slips by a day. The warning was sitting in your inbox. Nudge finds it and keeps the date.</p>
+</section>
+
+<section class="tour" id="how">
+  <div class="steps">
+    <article data-screen="0">
+      <h2>Everything due, on one screen.</h2>
+      <p>See what the week will cost and what comes first. Cards, subscriptions, insurance, car loans, mortgages and returns all sit in one list, sorted by date.</p>
+      <div class="phone inline"><img loading="lazy" src="img/home.webp" width="780" height="1696" alt="Home screen with this week's total and upcoming deadlines"></div>
+    </article>
+    <article data-screen="1">
+      <h2>Returns, ready for the counter.</h2>
+      <p>Sending back three things in three packages? Each item gets its own QR code or its own label, so you know which one to show. Need paper? Print just the shipping label.</p>
+      <div class="phone inline"><img loading="lazy" src="img/return.webp" width="780" height="1696" alt="A return split into three packages, each with its own QR code"></div>
+    </article>
+    <article data-screen="2">
+      <h2>Know when the fee really hits.</h2>
+      <p>The due date is only half the story. Nudge shows the grace window next to it, with the late fee and the day it lands.</p>
+      <div class="phone inline"><img loading="lazy" src="img/loan.webp" width="780" height="1696" alt="A car payment with its due date, grace window and late fee"></div>
+    </article>
+    <article data-screen="3">
+      <h2>Watch the savings add up.</h2>
+      <p>Refunds you got back and late fees you avoided are counted in one place, with a history behind every dollar.</p>
+      <div class="phone inline"><img loading="lazy" src="img/saved.webp" width="780" height="1696" alt="Money back screen with refunds recovered and late fees avoided"></div>
+    </article>
+  </div>
+  <div class="pin" aria-hidden="true"><div class="phone" id="tourPhone">
+    <img class="on" src="img/home.webp" width="780" height="1696" alt=""><img src="img/return.webp" width="780" height="1696" alt=""><img src="img/loan.webp" width="780" height="1696" alt=""><img src="img/saved.webp" width="780" height="1696" alt="">
+  </div></div>
+</section>
+
+<section class="alert">
+  <div class="words">
+    <h2>A reminder you will actually hear.</h2>
+    <p>Notifications are easy to swipe away. For the ones that matter, Nudge can read the deadline aloud: who it is, how much, and when it is due.</p>
+  </div>
+  <div class="phone dark"><img loading="lazy" src="img/alert.webp" width="780" height="1696" alt="Spoken alert screen for a $312.40 card payment due tomorrow, with Not now and Listen buttons"></div>
+</section>
+
+<section class="privacy" id="privacy">
+  <h2>Your email is read on your iPhone.</h2>
+  <p class="lead">When you connect an inbox, messages travel straight from your email provider to your phone.</p>
+  <div class="route" role="img" aria-label="Email goes from your provider directly to your iPhone, without a Nudge server in between">
+    <div><svg viewBox="0 0 48 48"><rect x="6" y="11" width="36" height="26" rx="5"/><path d="m7 14 17 13 17-13"/></svg><b>Your email provider</b></div>
+    <i><em></em></i>
+    <div><svg viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="6"/><path d="M21 9h6"/></svg><b>Your iPhone</b></div>
+  </div>
+  <div class="facts">
+    <p><b>Read-only.</b> Nudge cannot send, delete or change anything in your mailbox.</p>
+    <p><b>On your device.</b> Apple's on-device model reads the emails, and your deadlines are stored on your phone.</p>
+    <p><b>Never sold.</b> Your data is not sold, used for ads or used to train AI models.</p>
+  </div>
+  <p><a class="more" href="privacy.html">Read the privacy policy</a></p>
+</section>
+
+<section class="faq" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details><summary>When can I get it?</summary><p>Nudge is in private beta on iPhone. It will be on the App Store when it is ready.</p></details>
+    <details><summary>Do I have to connect my email?</summary><p>No. You can add a deadline by hand, scan a receipt or paste in an email. Connecting an inbox lets Nudge find them for you.</p></details>
+    <details><summary>Can Nudge pay a bill or cancel a subscription?</summary><p>No. It tells you what is due and when, and you decide what to do about it.</p></details>
+    <details><summary>How do I disconnect my email?</summary><p>Open Settings in Nudge and disconnect the account. Deleting the app also deletes the data it keeps on your iPhone.</p></details>
+  </div>
+</section>
+
+<section class="end">
+  <img src="icon.svg" alt="" width="96" height="96">
+  <h2>Keep more of your money.</h2>
+  <p class="lead">Nudge is coming soon to iPhone.</p>
+</section>
+</main>
+
+<footer class="foot"><div>
+  <p>App screens show sample data. Stores, banks and amounts are made up.</p>
+  <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav>
+  <p>© 2026 Nudge. iPhone and App Store are trademarks of Apple Inc.</p>
+</div></footer>
+<script src="site.js?v=2"></script>
+</body>
+</html>
