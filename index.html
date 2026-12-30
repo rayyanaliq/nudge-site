@@ -5,19 +5,32 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Nudge: a heads-up before it costs you</title>
 <meta name="description" content="Nudge finds the returns, renewals and bills in your email and reminds you in time. Coming soon to iPhone.">
-<meta name="theme-color" content="#f5f5f7">
 <link rel="canonical" href="https://mynudge.co/">
-<meta property="og:title" content="Nudge: a heads-up before it costs you">
-<meta property="og:description" content="Returns, renewals and bills, caught in time. Coming soon to iPhone.">
-<meta property="og:url" content="https://mynudge.co/">
+<meta name="application-name" content="Nudge">
+<meta name="apple-mobile-web-app-title" content="Nudge">
+<meta name="theme-color" content="#f5f5f7">
+<meta property="og:site_name" content="Nudge">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://mynudge.co/img/share.png?v=3">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://mynudge.co/">
+<meta property="og:title" content="Nudge: a heads-up before it costs you">
+<meta property="og:description" content="Nudge finds the returns, renewals and bills in your email and reminds you in time. Coming soon to iPhone.">
+<meta property="og:image" content="https://mynudge.co/img/share.png?v=5">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Nudge logo and tagline, A heads-up before it costs you, beside the app on an iPhone">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="img/icon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="img/icon-180.png">
-<link rel="preload" as="image" href="img/home.webp">
-<link rel="stylesheet" href="style.css?v=3">
+<meta name="twitter:title" content="Nudge: a heads-up before it costs you">
+<meta name="twitter:description" content="Nudge finds the returns, renewals and bills in your email and reminds you in time. Coming soon to iPhone.">
+<meta name="twitter:image" content="https://mynudge.co/img/share.png?v=5">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="image" href="/img/home.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://mynudge.co/#org", "name": "Nudge", "url": "https://mynudge.co/", "logo": "https://mynudge.co/img/icon-512.png", "slogan": "A heads-up before it costs you."}, {"@type": "WebSite", "name": "Nudge", "alternateName": "mynudge.co", "url": "https://mynudge.co/", "publisher": {"@id": "https://mynudge.co/#org"}}]}</script>
+<link rel="stylesheet" href="/style.css?v=5">
 </head>
 <body class="home">
 <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +44,7 @@
   <h1>A <span>heads-up</span> before it costs you.</h1>
   <p class="lead">Nudge finds the returns, renewals and bills in your email, then reminds you while there is still time.</p>
   <p class="cta"><a class="button" href="#how">See how it works</a><span>Coming soon to iPhone</span></p>
-  <div class="stage"><div class="phone" id="heroPhone"><img src="img/home.webp" width="780" height="1696" alt="Nudge home screen: $494.89 due this week, a calendar of upcoming dates, and a list of what is next"></div></div>
+  <div class="stage"><div class="phone" id="heroPhone" data-start="tab:home"><img src="img/home.webp" width="780" height="1696" alt="Nudge home screen: $494.89 due this week, a calendar of upcoming dates, and a list of what is next"></div><button class="try" type="button" hidden></button></div>
 </section>
 
 <section class="say">
@@ -40,30 +53,28 @@
 
 <section class="tour" id="how">
   <div class="steps">
-    <article data-screen="0">
+    <article data-show="tab:home">
       <h2>Everything due, on one screen.</h2>
       <p>See what the week will cost and what comes first. Cards, subscriptions, insurance, car loans, mortgages and returns all sit in one list, sorted by date.</p>
-      <div class="phone inline"><img loading="lazy" src="img/home.webp" width="780" height="1696" alt="Home screen with this week's total and upcoming deadlines"></div>
+      <div class="inline"><div class="phone" data-start="tab:home"><img loading="lazy" src="img/home.webp" width="780" height="1696" alt="Home screen with this week's total and upcoming deadlines"></div><button class="try" type="button" hidden></button></div>
     </article>
-    <article data-screen="1">
+    <article data-show="sheet:pass">
       <h2>Returns, ready for the counter.</h2>
       <p>Sending back three things in three packages? Each item gets its own QR code or its own label, so you know which one to show. Need paper? Print just the shipping label.</p>
-      <div class="phone inline"><img loading="lazy" src="img/return.webp" width="780" height="1696" alt="A return split into three packages, each with its own QR code"></div>
+      <div class="inline"><div class="phone" data-start="sheet:pass"><img loading="lazy" src="img/return.webp" width="780" height="1696" alt="A return split into three packages, each with its own QR code"></div><button class="try" type="button" hidden></button></div>
     </article>
-    <article data-screen="2">
+    <article data-show="sheet:loan">
       <h2>Know when the fee really hits.</h2>
       <p>The due date is only half the story. Nudge shows the grace window next to it, with the late fee and the day it lands.</p>
-      <div class="phone inline"><img loading="lazy" src="img/loan.webp" width="780" height="1696" alt="A car payment with its due date, grace window and late fee"></div>
+      <div class="inline"><div class="phone" data-start="sheet:loan"><img loading="lazy" src="img/loan.webp" width="780" height="1696" alt="A car payment with its due date, grace window and late fee"></div><button class="try" type="button" hidden></button></div>
     </article>
-    <article data-screen="3">
+    <article data-show="tab:done">
       <h2>Watch the savings add up.</h2>
       <p>Refunds you got back and late fees you avoided are counted in one place, with a history behind every dollar.</p>
-      <div class="phone inline"><img loading="lazy" src="img/saved.webp" width="780" height="1696" alt="Money back screen with refunds recovered and late fees avoided"></div>
+      <div class="inline"><div class="phone" data-start="tab:done"><img loading="lazy" src="img/saved.webp" width="780" height="1696" alt="Money back screen with refunds recovered and late fees avoided"></div><button class="try" type="button" hidden></button></div>
     </article>
   </div>
-  <div class="pin" aria-hidden="true"><div class="phone" id="tourPhone">
-    <img class="on" src="img/home.webp" width="780" height="1696" alt=""><img src="img/return.webp" width="780" height="1696" alt=""><img src="img/loan.webp" width="780" height="1696" alt=""><img src="img/saved.webp" width="780" height="1696" alt="">
-  </div></div>
+  <div class="pin"><div><div class="phone" id="tourPhone"><img src="img/home.webp" width="780" height="1696" alt=""></div><button class="try" type="button" hidden></button></div></div>
 </section>
 
 <section class="alert">
@@ -71,7 +82,7 @@
     <h2>A reminder you will actually hear.</h2>
     <p>Notifications are easy to swipe away. For the ones that matter, Nudge can read the deadline aloud: who it is, how much, and when it is due.</p>
   </div>
-  <div class="phone dark"><img loading="lazy" src="img/alert.webp?v=3" width="780" height="1696" alt="Spoken alert screen for a $312.40 card payment due tomorrow, with Not now and Listen buttons"></div>
+  <div class="hold"><div class="phone dark" data-start="call:call"><img loading="lazy" src="img/alert.webp?v=3" width="780" height="1696" alt="Spoken alert screen for a $312.40 card payment due tomorrow, with Not now and Listen buttons"></div><button class="try" type="button" hidden></button></div>
 </section>
 
 <section class="privacy" id="privacy">
@@ -111,6 +122,7 @@
   <nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a></nav>
   <p>© 2026 Nudge. iPhone and App Store are trademarks of Apple Inc.</p>
 </div></footer>
-<script src="site.js?v=3"></script>
+<script src="demo.js?v=5"></script>
+<script src="site.js?v=5"></script>
 </body>
 </html>
